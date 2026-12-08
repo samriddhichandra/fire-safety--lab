@@ -1,0 +1,1 @@
+import { Html, useProgress } from '@react-three/drei'; export function SceneLoader(){const {progress}=useProgress();return <Html center><div className="scene-loader"><i/>{Math.round(progress)}%<small>Preparing 3D scene</small></div></Html>}
